@@ -1,6 +1,6 @@
 {
   "version": "3.3",
-  "total_dispositivos": 183,
+  "total_dispositivos": 184,
   "devices": [
     {
       "cliente": "Jose CEO 1",
@@ -2008,6 +2008,17 @@
       "cliente": "Nicoll Juliana Herrera Teran",
       "device_name": "DESKTOP-NVLLVPJ",
       "processor_id": "BFEBFBFF000806C1",
+      "modules": {
+        "clinica": true,
+        "rotulado": true,
+        "parenteral": true,
+        "estandarizacion": false
+      }
+    },
+    {
+      "cliente": "JONATAN TORRES DURAN",
+      "device_name": "ASUS-JONATAN",
+      "processor_id": "BFEBFBFF000B06A3",
       "modules": {
         "clinica": true,
         "rotulado": true,
