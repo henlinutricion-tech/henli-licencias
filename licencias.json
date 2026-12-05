@@ -1,6 +1,6 @@
 {
   "version": "3.3",
-  "total_dispositivos": 184,
+  "total_dispositivos": 185,
   "devices": [
     {
       "cliente": "Jose CEO 1",
@@ -2019,6 +2019,17 @@
       "cliente": "JONATAN TORRES DURAN",
       "device_name": "ASUS-JONATAN",
       "processor_id": "BFEBFBFF000B06A3",
+      "modules": {
+        "clinica": true,
+        "rotulado": true,
+        "parenteral": true,
+        "estandarizacion": false
+      }
+    },
+    {
+      "cliente": "Melany Tocora",
+      "device_name": "MELANY",
+      "processor_id": "BFEBFBFF000906A4",
       "modules": {
         "clinica": true,
         "rotulado": true,
