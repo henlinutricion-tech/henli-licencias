@@ -1,6 +1,6 @@
 {
   "version": "3.3",
-  "total_dispositivos": 186,
+  "total_dispositivos": 187,
   "devices": [
     {
       "cliente": "Jose CEO 1",
@@ -2041,6 +2041,17 @@
       "cliente": "NECCY PATRICIA GARCIA RIAÑOS",
       "device_name": "DESKTOP-UPO23SK",
       "processor_id": "BFEBFBFF000B06A3",
+      "modules": {
+        "clinica": true,
+        "rotulado": true,
+        "parenteral": true,
+        "estandarizacion": false
+      }
+    },
+    {
+      "cliente": "Yaneth Patricia Giraldo Gomez",
+      "device_name": "DESKTOP-NNLKG0V",
+      "processor_id": "178BFBFF008A0F00",
       "modules": {
         "clinica": true,
         "rotulado": true,
