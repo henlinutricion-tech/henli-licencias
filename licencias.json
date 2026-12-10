@@ -1,6 +1,6 @@
 {
   "version": "3.3",
-  "total_dispositivos": 187,
+  "total_dispositivos": 188,
   "devices": [
     {
       "cliente": "Jose CEO 1",
@@ -2052,6 +2052,17 @@
       "cliente": "Yaneth Patricia Giraldo Gomez",
       "device_name": "DESKTOP-NNLKG0V",
       "processor_id": "178BFBFF008A0F00",
+      "modules": {
+        "clinica": true,
+        "rotulado": true,
+        "parenteral": true,
+        "estandarizacion": false
+      }
+    },
+    {
+      "cliente": "Sheily Sofia Gamarra Castro",
+      "device_name": "DESKTOP-U0AJL34",
+      "processor_id": "00670F00178BFBFF",
       "modules": {
         "clinica": true,
         "rotulado": true,
