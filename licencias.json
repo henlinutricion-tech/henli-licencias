@@ -1,6 +1,6 @@
 {
   "version": "3.3",
-  "total_dispositivos": 189,
+  "total_dispositivos": 190,
   "devices": [
     {
       "cliente": "Jose CEO 1",
@@ -2074,6 +2074,17 @@
       "cliente": "Andrea Juliana Suarez Rincon",
       "device_name": "LAPTOP-0EPS4J1C",
       "processor_id": "BFEBFBFF000706E5",
+      "modules": {
+        "clinica": true,
+        "rotulado": true,
+        "parenteral": true,
+        "estandarizacion": false
+      }
+    },
+    {
+      "cliente": "Julieth Andrea Calderón Prieto",
+      "device_name": "JULIETH",
+      "processor_id": "BFEBFBFF000B06A2",
       "modules": {
         "clinica": true,
         "rotulado": true,
