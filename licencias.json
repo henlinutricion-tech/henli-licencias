@@ -1,6 +1,6 @@
 {
   "version": "3.3",
-  "total_dispositivos": 191,
+  "total_dispositivos": 192,
   "devices": [
     {
       "cliente": "Jose CEO 1",
@@ -2096,6 +2096,17 @@
       "cliente": "Jason Martinez",
       "device_name": "JASON",
       "processor_id": "178BFBFF00A50F00",
+      "modules": {
+        "clinica": true,
+        "rotulado": true,
+        "parenteral": true,
+        "estandarizacion": false
+      }
+    },
+    {
+      "cliente": "DANIEL BOLAÑO",
+      "device_name": "DESKTOP-4ACQA0L",
+      "processor_id": "178BFBFF008A0F00",
       "modules": {
         "clinica": true,
         "rotulado": true,
